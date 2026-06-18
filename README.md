@@ -1,2 +1,2 @@
 # exercicios
-Questoes dos exercicios 28, 29 e 30 respondidas 
+Os Exercicios estão divididos em DOC, cada exercicio poussi um DOC com suas questões respondidas
