@@ -1,0 +1,35 @@
+Exercício 28
+
+Questão:
+
+1 - Falha no Processo Disciplinado:
+
+O erro do Carlos foi de enviar o projeto diretamente para a branch peincipal, sem ter executado todas as validações que reproduzisse o ambiente da Integração Contínua.
+
+* Ele deveria ter feito um git pull para atualizar o código com a versão mais recente do repositório
+
+*Executar os testes de unidade, integração e funcionais
+
+*Validar se a nova regra de frete não impactou as funcionalidades do sistema
+
+*Após toda a verificação então fazer o git push para a branch principal
+
+2 - Reação da equipe:
+
+Com o build apresentando falha, a prioridade da equipe deve ser a de corrigir a pipeline
+
+* Interromper temporariamente o desenvolvimento de novas funcionalidades
+
+* Investigar imediatamente a causa da falha 
+
+* O problema deve ser corrigido e revertido imediatamente
+
+* A branch deve voltar ao estado estável antes de novas alterações serem integradas
+
+Para o caso da Ana 
+
+* Não enviar a sua correção urgente enquanto o build estiver quebrado
+
+* Primeiro deve-se restaurar a estabilidade da branch
+
+* Quando a build voltar para a cor verde, ela poderá integrar as alterações com segurança
